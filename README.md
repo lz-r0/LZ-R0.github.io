@@ -1,2 +1,2 @@
-# LZ-R0.github.io
+# lz-r0.github.io
 To create pages
